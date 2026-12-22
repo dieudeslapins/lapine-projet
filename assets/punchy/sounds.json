@@ -1,0 +1,52 @@
+{
+  "animationssounds/karambit_hand_in": {
+    "sounds": [
+      "punchy:animationssounds/karambit_hand_in"
+    ]
+  },
+  "animationssounds/karambit_attack_1": {
+    "sounds": [
+      "punchy:animationssounds/karambit_attack_1"
+    ]
+  },
+  "animationssounds/karambit_attack_2": {
+    "sounds": [
+      "punchy:animationssounds/karambit_attack_2"
+    ]
+  },
+  "animationssounds/karambit_attack_3": {
+    "sounds": [
+      "punchy:animationssounds/karambit_attack_3"
+    ]
+  },
+  "animationssounds/karambit_critical_attack_part_1": {
+    "sounds": [
+      "punchy:animationssounds/karambit_critical_attack_part_1"
+    ]
+  },
+  "animationssounds/karambit_critical_attack_part_2": {
+    "sounds": [
+      "punchy:animationssounds/karambit_critical_attack_part_2"
+    ]
+  },
+  "animationssounds/karambit_spin_1": {
+    "sounds": [
+      "punchy:animationssounds/karambit_spin_1"
+    ]
+  },
+  "animationssounds/karambit_spin_2": {
+    "sounds": [
+      "punchy:animationssounds/karambit_spin_2"
+    ]
+  },
+  "animationssounds/karambit_quick_inspect": {
+    "sounds": [
+      "punchy:animationssounds/karambit_quick_inspect"
+    ]
+  },
+  "animationssounds/karambit_inspect": {
+    "sounds": [
+      "punchy:animationssounds/karambit_inspect"
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "oversized_in_gui": true,
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": "Gilded Netherite Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/gilded_netherite"
+        }
+      },
+      {
+        "when": "Amethyst Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/amethyst"
+        }
+      },
+      {
+        "when": "Blaze Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/blaze"
+        }
+      },
+      {
+        "when": "Breeze Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/breeze"
+        }
+      },
+      {
+        "when": "Creeper Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/creeper"
+        }
+      },
+      {
+        "when": "Dragon's Breath Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/dragons_breath"
+        }
+      },
+      {
+        "when": "Emerald Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/emerald"
+        }
+      },
+      {
+        "when": "Ender Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/ender"
+        }
+      },
+      {
+        "when": "End Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/end"
+        }
+      },
+      {
+        "when": "Glowstone Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/glowstone"
+        }
+      },
+      {
+        "when": "Gold Plated Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/gold_plated"
+        }
+      },
+      {
+        "when": "Lapis Lazuli Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/lapiz_lazuli"
+        }
+      },
+      {
+        "when": "Redstone Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/redstone"
+        }
+      },
+      {
+        "when": "Heart of the Sea Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/heart_of_the_sea"
+        }
+      },
+      {
+        "when": "Sculk Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/sculk"
+        }
+      },
+      {
+        "when": "Magma Karambit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/magma"
+        }
+      },
+      {
+        "when": "Karambit Autotronic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_autotronic"
+        }
+      },
+      {
+        "when": "Karambit Blue Gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_blue_gem"
+        }
+      },
+      {
+        "when": "Karambit Case Hardened",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_case_hardened"
+        }
+      },
+      {
+        "when": "Karambit Crimson Web",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_crimson_web"
+        }
+      },
+      {
+        "when": "Karambit Doppler",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_doppler"
+        }
+      },
+      {
+        "when": "Karambit Doppler Black Pearl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_doppler_black_pearl"
+        }
+      },
+      {
+        "when": "Karambit Doppler Phase 2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_doppler_phase_2"
+        }
+      },
+      {
+        "when": "Karambit Doppler Ruby",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_doppler_ruby"
+        }
+      },
+      {
+        "when": "Karambit Doppler Sapphire",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_doppler_sapphire"
+        }
+      },
+      {
+        "when": "Karambit Doppler Sapphire 180",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_doppler_sapphire_rare"
+        }
+      },
+      {
+        "when": "Karambit Fade",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_fade"
+        }
+      },
+      {
+        "when": "Karambit Full Fade",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_full_fade"
+        }
+      },
+      {
+        "when": "Karambit Gamma Doppler",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_gamma_doppler"
+        }
+      },
+      {
+        "when": "Karambit Gamma Doppler Emerald",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_gamma_doppler_emerald"
+        }
+      },
+      {
+        "when": "Karambit Marble Fade",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_marble_fade"
+        }
+      },
+      {
+        "when": "Karambit Slaughter",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_slaughter"
+        }
+      },
+      {
+        "when": "Karambit Tiger Tooth",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/skins/cs_tiger_tooth"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_sword"
+    }
+  }
+}

@@ -5,3 +5,4 @@ Pour pouvoir accéder à l'ensemble du contenu du ressources pack veuillez insta
 	- EMF				https://modrinth.com/mod/4I1XuqiY
 	- ETF				https://modrinth.com/mod/BVzZfTc1
 	- Continuity			https://modrinth.com/mod/1IjD5062
+	- Punchy! (karambit en netherite)	https://modrinth.com/mod/punchy-fpa
