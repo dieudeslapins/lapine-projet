@@ -29,6 +29,16 @@
       }
     ]
   },
+  "entity.skeleton.shoot": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "random/bow_new",
+        "pitch": 1,
+        "volume": 1.5
+      }
+    ]
+  },
   "item.crossbow.shoot": {
     "replace": true,
     "sounds": [
