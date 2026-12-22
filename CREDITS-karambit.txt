@@ -21,8 +21,9 @@ Modèle 3D par défaut de l'épée en netherite (karambit "Blue Gem" détaillé)
     0,2125 unité) puis fusion en 4 777 éléments (cuboides) - fichier
     assets/minecraft/models/item/netherite_sword.json.
   Finition "Blue Gem" (Case Hardened) : texture 256x256 générée et appliquée par
-    voxel (lame bleu cobalt/azur avec volutes turquoise et violettes, éclats dorés
-    à la base de la lame, manche et anneau or bronze) -
+    voxel (lame bleu cobalt/azur avec volutes turquoise et violettes et éclats
+    dorés à la base, manche en acier graphite sombre, anneau Case Hardened
+    turquoise/bleu avec taches dorées) -
     assets/minecraft/textures/item/karambits_default.png.
   Le skin "Karambit Blue Gem" (nom à l'enclume) pointe aussi vers ce modèle.
 

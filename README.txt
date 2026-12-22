@@ -8,3 +8,8 @@ Pour pouvoir accéder à l'ensemble du contenu du ressources pack veuillez insta
 	- Punchy! (karambit en netherite)	https://modrinth.com/mod/punchy-fpa
 
 L'épée en netherite utilise le modèle 3D détaillé du karambit CS2 "Blue Gem" (voir CREDITS-karambit.txt).
+
+Les armes à feu (arc = Desert Eagle, arbalète = AWP) sont des modèles 3D prévus pour le rendu
+de Minecraft vanilla. Avec Punchy!, ajouter "minecraft:bow" et "minecraft:crossbow" dans
+"itemBlacklist" de config/punchy/punchy_config.json (déjà fait dans l'instance 26.3) pour
+qu'elles gardent leur position et leur rendu d'origine en vue première personne.
