@@ -12,6 +12,20 @@ Animations en jeu : nécessite le mod Punchy!
   https://modrinth.com/mod/punchy-fpa
   (punchy-3.2c-fabric-26.3.jar installé dans le dossier mods de l'instance)
 
+Modèle 3D par défaut de l'épée en netherite (karambit "Blue Gem" détaillé) :
+  Géométrie : modèle 3D du karambit de Counter-Strike 2 (export GLB Source 2 Viewer,
+    13 938 triangles) issu du dépôt GitHub axisispro123-oss/CS2-Custom-Skin-Changer
+    (cs2_assets/preview_models/...knife_karambit...glb), avec sa texture UV d'origine
+    (karam_color_psd) comme base de détails.
+  Conversion Minecraft : voxelisation du maillage CS2 (grille 12 x 160 x 126, pas de
+    0,2125 unité) puis fusion en 4 777 éléments (cuboides) - fichier
+    assets/minecraft/models/item/netherite_sword.json.
+  Finition "Blue Gem" (Case Hardened) : texture 256x256 générée et appliquée par
+    voxel (lame bleu cobalt/azur avec volutes turquoise et violettes, éclats dorés
+    à la base de la lame, manche et anneau or bronze) -
+    assets/minecraft/textures/item/karambits_default.png.
+  Le skin "Karambit Blue Gem" (nom à l'enclume) pointe aussi vers ce modèle.
+
 Seule l'épée en netherite est remplacée par le karambit.
 L'épée en diamant (texture rose du pack) et les autres épées ne sont pas modifiées.
 

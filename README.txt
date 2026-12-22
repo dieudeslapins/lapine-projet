@@ -6,3 +6,5 @@ Pour pouvoir accéder à l'ensemble du contenu du ressources pack veuillez insta
 	- ETF				https://modrinth.com/mod/BVzZfTc1
 	- Continuity			https://modrinth.com/mod/1IjD5062
 	- Punchy! (karambit en netherite)	https://modrinth.com/mod/punchy-fpa
+
+L'épée en netherite utilise le modèle 3D détaillé du karambit CS2 "Blue Gem" (voir CREDITS-karambit.txt).
