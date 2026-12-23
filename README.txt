@@ -13,3 +13,8 @@ Les armes à feu (arc = Desert Eagle, arbalète = AWP) sont des modèles 3D pré
 de Minecraft vanilla. Avec Punchy!, ajouter "minecraft:bow" et "minecraft:crossbow" dans
 "itemBlacklist" de config/punchy/punchy_config.json (déjà fait dans l'instance 26.3) pour
 qu'elles gardent leur position et leur rendu d'origine en vue première personne.
+
+Vision nocturne (fullbright) : shader maison assets/minecraft/shaders/core/lightmap.fsh
+pour la 26.3 (meme interface que le shader vanilla, lumiere blanche forcee).
+Gama Vision de kotoritos (tous droits reserves) a servi de reference pour confirmer que
+l'override de lightmap.fsh fonctionne en 26.3 ; aucun fichier de ce pack n'est copie.
