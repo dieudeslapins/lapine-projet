@@ -25,3 +25,9 @@ Aucun fichier de ce pack n'est copie.
 
 Numero de niveau d'XP en rose : shader text.vsh (#80FF20 et #FF55FF -> #EAB5F8) et
 couleur de secours dans les fichiers de langue (gui.experience.level = §d%s).
+
+Indicateurs de croissance des cultures (ble, carottes, pommes de terre, betteraves,
+cacao, nether wart, baies sucrees, fleur torche, amethyste...) : textures 16x16 importees
+de HyperGrowth v1.4.0 de HyperProjects (https://modrinth.com/project/hypergrowth),
+sous licence MIT (texte complet dans CREDITS-hypergrowth.txt). Cultures supplementaires
+et corrections : HyperProjects ; textures de base : Baruch (Crop Growth Indicator).
