@@ -28,11 +28,17 @@ layout(location = 3) out vec2 texCoord0;
 void main() {
     gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
 
-    // Niveau d'XP : le jeu le dessine en #80FF20 (code en dur) -> remplacé par #EAB5F8
+    // XP level number: vanilla hardcodes #80FF20 -> recolor to #EAB5F8 (pink XP bar).
+    // The lang override (gui.experience.level) also tints it #FF55FF as a fallback.
     vec4 textColor = Color;
     if (distance(textColor.rgb, vec3(128.0, 255.0, 32.0) / 255.0) < 0.01) {
         textColor.rgb = vec3(234.0, 181.0, 248.0) / 255.0;
     }
+#ifdef IS_GUI
+    else if (distance(textColor.rgb, vec3(255.0, 85.0, 255.0) / 255.0) < 0.01) {
+        textColor.rgb = vec3(234.0, 181.0, 248.0) / 255.0;
+    }
+#endif
 
 #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
     sphericalVertexDistance = fog_spherical_distance(Position);

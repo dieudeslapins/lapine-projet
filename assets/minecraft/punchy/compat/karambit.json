@@ -1,4 +1,5 @@
 {
+  "keepShaders": true,
   "itemSpecific": {
     "minecraft:netherite_sword": {
       "disable_sprint_lateral_tilt": true,

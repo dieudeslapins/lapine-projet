@@ -16,5 +16,12 @@ qu'elles gardent leur position et leur rendu d'origine en vue premiÃ¨re personne
 
 Vision nocturne (fullbright) : shader maison assets/minecraft/shaders/core/lightmap.fsh
 pour la 26.3 (meme interface que le shader vanilla, lumiere blanche forcee).
-Gama Vision de kotoritos (tous droits reserves) a servi de reference pour confirmer que
-l'override de lightmap.fsh fonctionne en 26.3 ; aucun fichier de ce pack n'est copie.
+Le mod Punchy remplace les shaders des packs qui contiennent des fichiers
+assets/minecraft/punchy/... par ceux de vanilla, sauf si un fichier compat contient
+"keepShaders": true (c'est fait dans assets/minecraft/punchy/compat/karambit.json).
+Gama Vision de kotoritos (tous droits reserves) n'est plus necessaire : il fait la meme
+chose en surchargeant lightmap.fsh et peut rester desactive/supprime de la liste des packs.
+Aucun fichier de ce pack n'est copie.
+
+Numero de niveau d'XP en rose : shader text.vsh (#80FF20 et #FF55FF -> #EAB5F8) et
+couleur de secours dans les fichiers de langue (gui.experience.level = §d%s).

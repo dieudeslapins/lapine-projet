@@ -1,6 +1,8 @@
 {
   "pack": {
     "pack_format": 97,
+    "min_format": 97,
+    "max_format": [97, 1],
     "description": "Lapine 💗 Kawaii Pack, and more..."
   }
 }
